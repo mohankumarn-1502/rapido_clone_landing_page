@@ -1,0 +1,397 @@
+*{
+    font-family: "Noto Sans", sans-serif;
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+#favicon{
+    border-radius: 50%;
+}
+#header{
+    display: flex;
+    margin-top: 1%;
+    justify-content: space-around;
+    align-items:center; 
+    height: 10vh;
+    width: 100%;
+    line-height: 29px;
+}
+#nav>ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+li{
+    padding-left:40px ;
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(51, 51, 51);
+}
+li:hover{
+    color: rgb(128,128,128);
+    cursor: pointer;
+}
+#ride{
+    background-image:url("https://ik.imagekit.io/9jskk4vct8/Rapido/locationBG.png?updatedAt=1764174367340");
+    height: 75vh;
+    width: 100%;
+    padding: 64px 48px;
+}
+#ride>h1{
+    color: rgb(51, 51, 51);
+    font-size: 51px;
+    text-align: center;
+    font-weight: 700;
+}
+input{
+    width: 44%;
+    border-radius: 8px;
+    border: 0.5px solid rgb(178, 178, 178);
+    display: block;
+    height: 68px;
+    font-size: 18px;
+    padding-left:60px ;
+    padding-right: 30px ;
+    margin: 0px  400px;
+}
+#submit{
+    height: 78px;
+    width: 44%;
+    border-radius: 8px;
+    font-size: 30px;
+    font-weight: 700;
+    padding: 15px 18px;
+    margin: 50px 400px;
+    background-color: #FFCA20;
+    border-style: none;
+}
+#pickup{
+    position: relative;
+    top: 52.5px;
+    left: 420px;
+}
+#droppoint{
+    position: relative;
+    top: 52.5px;
+    left: 420px;
+}
+.img{
+    height: 24px;
+    width: 22px;
+}
+
+#submit:hover{
+    cursor: pointer;
+}
+#service{
+    height: 75vh;
+    width: 100%;
+    padding:44px 150px;
+    margin-bottom: 80px;
+}
+#service>h1{
+    font-size: 48px;
+    font-weight: 700;
+    text-align: left;
+    color: rgb(51, 51, 51);
+}
+.underline{
+    margin-top: 5px;
+    width: 76px;
+    height: 2px;
+    background-color: #FFCA20;
+}
+#container{
+    height: 60vh;
+}
+.vechicles{
+    margin: 15px 15px 0px 0px;
+    padding:15px 0px 0px;
+}
+
+#container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 2%;
+    
+}
+.images>p{
+    font-weight: 550;
+    font-size: 22px;
+    line-height: 31px;
+    text-align: left;
+    padding-left: 20px;
+    color: rgb(51, 51, 51);
+}
+.vechicles{
+    height:140px;
+    width: 160px;
+}
+#container2{
+    height: 180vh;
+    background-color: #f6f7f9;
+}
+
+.content>img{
+    width: 50%;
+    height: 200px;
+    width: 200px;
+}
+.content {
+    padding-left:12%;
+    width:70%;
+}
+.content>h1{
+    font-size: 48px;
+    font-weight: 700;
+    text-align: left;
+    color: rgb(26, 32, 42);
+}
+.content>p{
+    text-align: left;
+    margin-top:2.8%;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgb(26, 32, 42);
+    line-height: 42px;
+}
+.content>button{
+    margin-top: 8%;
+    padding: 11px 16px;
+    background-color:rgb(26,32,42);
+    color: rgb(246, 247, 249);
+    font-size: 30px;
+    font-weight: 400;
+    border-radius: 50px;
+}
+#arrow{
+    height:18px;
+    padding-left:5px;
+}
+.pictures{
+    width: 30%;
+    height: 50%;
+}
+.pictures>img{
+    height: 500px;
+    width: 550px;
+    padding:11px 16px;
+}
+#bookride{
+    height: 50%;
+    width: 100%;
+    display:grid;
+    grid-template-columns:1100px 500px;
+    grid-gap: 20px;
+}
+#oldpic{
+    z-index:4;
+    position: relative;
+    right: 360px;
+    top: 7%;
+}
+#oldcontent{
+    z-index: 10;
+    position: relative;
+    top:13%;
+}
+#startearn{
+    height: 50%;
+    width: 100%;
+    display:grid;
+    grid-template-columns:590px 1100px;
+    grid-gap:20px;
+    padding-top:5%;
+}
+#newpic{
+    z-index:10;
+    position: relative;
+    left:120px;
+    
+}
+#newcontent{
+    width:70%;
+    z-index:14;
+    position: relative;
+    top:5%;
+
+}
+#ridebike:hover{
+    cursor: pointer;
+}
+#earning{
+    cursor: pointer;
+}
+
+#safety{
+    height: 70vh;
+    width: 100%;
+    display:grid;
+    grid-template-columns:590px 100px;
+    grid-gap: 20px;
+    
+}
+#picture>img{
+    height: 400px;
+    width: 550px;
+    margin-left: 10vw;
+    margin-top:50%;
+}
+#details>h1{
+    font-size: 48px;
+    font-weight: 700;
+    text-align: left;
+    color: rgb(51, 51, 51);
+}
+#details>p{
+    text-align: left;
+    margin-top:3%;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgb(26, 32, 42);
+    line-height: 42px;
+}
+#details{
+    padding-left:25%;
+    margin-left:20px;
+    margin-top: 14%;
+}
+#details>h2{
+    margin-top:4% ;
+    font-weight: 600;
+    font-size: 32px;
+    color: rgb(30, 75, 130);
+}
+#details>h2:hover{
+    cursor: pointer;
+}
+#download{
+    height: 50vh;
+    background-color: #000000;
+}
+#download>h1{
+    color:rgb(246, 247, 249);
+    text-align: center;
+    padding-top: 2%;
+    font-size: 48px;
+    font-weight: 700;
+}
+.new-underline{
+    margin-top: 5px;
+    width: 76px;
+    height: 2px;
+    background-color: #FFCA20;
+    margin-left: 47.5%;
+}
+#rapido{
+    display:grid;
+    grid-template-columns:300px 1100px;
+    grid-gap: 20px;
+}
+
+#taxi{
+    margin-left: 40%;
+    margin-top: 11%;
+    height: 200px;
+    width: 40vw;
+}
+#caption{
+    margin-top: 2%;
+    margin-left: 20%;
+    height: 200px;
+    width: 40vw;
+}
+
+.cab>p{
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+    color: rgb(246, 247, 249);
+} 
+#taxi>img{
+    height: 90px;
+    width: 90px;
+    margin-left: 65%;
+   
+}
+#taxi>p{
+   margin-left: 45%;
+   margin-top: 20px;
+}
+#caption>img{
+    height: 90px;
+    width: 90px;
+    margin-left: 55%;
+}
+#caption>p{
+   margin-left: 25%;
+   margin-top: 20px;
+}
+#taxi1:hover{
+    cursor:default;
+}
+#caption:hover{
+    cursor: default;
+}
+.cab>p:hover{
+    cursor:default;
+}
+#footer{
+    height:90vh;
+}
+#hr1{
+    margin-top: 2.8%;
+}
+.f-imgs{
+    height: 120px;
+    width: 120px;
+    margin: .4% 2%;
+}
+#f-img1{
+    margin-left:35%;
+}
+.f-imgs:hover{
+    cursor: pointer;
+}
+#rapidoinfo{
+    margin: 1.5% 0%;
+    height: 55vh;
+    
+}
+#end-footer{
+    margin-top: 1%;
+    margin-left: 15%;
+    text-align: left;
+    color: rgb(128, 128, 128);
+    font-weight: 400;
+    font-size: 16px;
+}
+#end-img{
+    margin-left:6% ;
+}
+#end-content{
+    height: 40vh;
+    display: flex;
+    position: relative;
+    top: 0%;
+}
+#nav-content{
+    height: 40vh;
+    width: 30vw;
+    padding-left:6.8%;
+}
+#rapido-benefits{
+    height: 40vh;
+    width: 70vw;
+}
+.end-context>p{
+    margin-top: 0%;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 40px;
+}
+.end-context>p:hover{
+    cursor: pointer;
+}
